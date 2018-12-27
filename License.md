@@ -1,4 +1,5 @@
 The license for the rewrite project is the MIT License for both of the main project and the package repositories. The MIT License is copied below:
+
 MIT License
 
 Copyright (c) 2018 YAPI Project
