@@ -3,11 +3,11 @@ Test is a package for most operating systems to test the installation by outputt
 
 ### Differences for operating systems
 
-##### Linux
+#### Linux
 Output "Hello World"
 
-##### MacOS (Darwin)
+#### MacOS (Darwin)
 Output "Hello World"
 
-##### Windows
+#### Windows
 Currently not supported
