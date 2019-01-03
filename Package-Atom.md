@@ -10,7 +10,7 @@ Atom is a text editor by github with support for advanced editing of the gui wit
 Installs Atom
 
 #### MacOS (Darwin)
-Currently not supported
+Installs Atom in Applications
 
 #### Windows
 Currently not supported
