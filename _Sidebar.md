@@ -10,4 +10,6 @@ Packages Repositories:
 * [Mac OS](https://github.com/YetAnotherPackageInstaller/packages-darwin)
 
 Package Wiki Pages:
+* [Atom](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Atom)
+* [Discord](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Discord)
 * [Test](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Test)

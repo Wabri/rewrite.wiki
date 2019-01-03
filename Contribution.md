@@ -6,7 +6,13 @@ Contributions can be made to this rewrite project to provide new features. Pleas
 
 #### Packages
 
-Contributions for packages should be made to the repository for that operating system. Linux distributions are in packages-linux-distribution. MacOS packages are in packages-darwin. Windows packages will be in packages-windows. If there is an operating system you would like to develop for, please contact me and I will create a repository for that system. Any other operating systems that don't follow this standard will be changed will be addressed on a case by case basis. Packages for a system should be developed across all platforms available for that application. Any requests for packages should be filled in as issues in the rewrite repository.
+Contributions for package scripts should be made to the repository for that operating system. Requests for packages go into the issues section of the rewrite repository. You should try to make an attempt to write scripts for all operating systems that that software is available for. Some linux distributions are kept in the same repository such as ubuntu being part of the debian repository. The list of repositories is available below:
+
+* Debian  => packages-linux-debian
+* MacOS   => packages-darwin
+* Windows => packages-windows
+
+If there are platforms you would like to develop on. Please contact me to set up a repository in the organization and update wiki entries. If there are other platforms that require different scripting languages other than shell, they will be explained in the readme of the repository for that system.
 
 #### Wiki
 
