@@ -10,7 +10,7 @@ Discord is a chat platform featuring cross platform support, game overlays, game
 Installs Discord
 
 #### MacOS (Darwin)
-Currently not supported
+Installs Discord in Applications
 
 #### Windows
 Currently not supported
