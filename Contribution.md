@@ -6,7 +6,7 @@ Contributions can be made to this rewrite project to provide new features. Pleas
 
 #### Packages
 
-Contributions for package scripts should be made to the repository for that operating system. Requests for packages go into the issues section of the rewrite repository. You should try to make an attempt to write scripts for all operating systems that that software is available for. Some linux distributions are kept in the same repository such as ubuntu being part of the debian repository. The list of repositories is available below:
+Contributions for package scripts should be made to the repository for that operating system. Requests for packages go into the issues section of the rewrite repository. You should try to make an attempt to write scripts for all operating systems that software is available for. Some linux distributions are kept in the same repository such as ubuntu being part of the debian repository. The list of repositories is available below:
 
 * Debian  => packages-linux-debian
 * MacOS   => packages-darwin
