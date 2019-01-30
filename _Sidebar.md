@@ -19,6 +19,8 @@ Package Wiki Pages:
 * [Homebrew](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Homebrew)
 * [Intelij](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Idea)
 * [Java Development Kit](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-JDK)
+* [Light](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Light)
 * [Macports](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Macports)
+* [Mailspring](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Mailspring)
 * [Wireshark](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Wireshark)
 * [Test](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Test)
