@@ -10,7 +10,7 @@ Google Chrome is an internet browser with support for cloud synced bookmarks and
 Installs Google Chrome application.
 
 #### MacOS (Darwin)
-Currently not supported
+Installs and adds to launchpad
 
 #### Windows
 Currently not supported
