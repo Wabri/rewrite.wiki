@@ -11,9 +11,14 @@ Packages Repositories:
 
 Package Wiki Pages:
 * [Atom](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Atom)
-* [Discord](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Discord)
 * [Chrome](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Chrome)
+* [Discord](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Discord)
+* [Dropbox](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Dropbox)
+* [Eclipse](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Eclipse)
 * [Gitkraken](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Gitkraken)
 * [Homebrew](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Homebrew)
+* [Intelij](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Idea)
+* [JDK](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-JDK)
 * [Macports](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Macports)
+* [Wireshark](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Wireshark)
 * [Test](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Test)
