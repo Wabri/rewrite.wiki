@@ -22,5 +22,7 @@ Package Wiki Pages:
 * [Light](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Light)
 * [Macports](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Macports)
 * [Mailspring](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Mailspring)
+* [NodeJS](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-NodeJS)
+* [Nvidia Driver](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-NividaDriver)
 * [Wireshark](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Wireshark)
 * [Test](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Test)
