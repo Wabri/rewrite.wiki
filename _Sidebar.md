@@ -18,7 +18,7 @@ Package Wiki Pages:
 * [Gitkraken](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Gitkraken)
 * [Homebrew](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Homebrew)
 * [Intelij](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Idea)
-* [JDK](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-JDK)
+* [Java Development Kit](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-JDK)
 * [Macports](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Macports)
 * [Wireshark](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Wireshark)
 * [Test](https://github.com/YetAnotherPackageInstaller/rewrite/wiki/Package-Test)
