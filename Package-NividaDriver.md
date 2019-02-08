@@ -8,7 +8,7 @@ Only for support of Geforce 4xx and higher GPUs supported devices: [Version 390.
 ### Differences for operating systems
 
 #### Linux
-Install the Nvidia drivers for 
+Install the Nvidia drivers for Geforce 4xx and higher
 
 #### MacOS (Darwin)
 Currently not supported
